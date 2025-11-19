@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Email Folder Explorer",
+  "version": "1.0.0",
+  "description": "Enumerate Thunderbird accounts and folders from a toolbar action.",
+  "applications": {
+    "gecko": {
+      "id": "email-folders@example.com",
+      "strict_min_version": "115.0"
+    }
+  },
+  "permissions": [
+    "accountsRead",
+    "folders"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_action": {
+    "default_title": "List folders",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "32": "icons/icon.svg"
+    }
+  },
+  "icons": {
+    "32": "icons/icon.svg",
+    "64": "icons/icon.svg"
+  }
+}
