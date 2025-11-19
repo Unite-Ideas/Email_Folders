@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Email Folder Explorer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Email Folder Explorer</h1>
+      <button id="refresh">Refresh</button>
+    </header>
+    <section id="content">
+      <p>Click <strong>Refresh</strong> to enumerate your accounts and folders.</p>
+    </section>
+    <template id="folder-template">
+      <li>
+        <span class="folder-name"></span>
+        <ul></ul>
+      </li>
+    </template>
+    <script src="popup.js"></script>
+  </body>
+</html>
